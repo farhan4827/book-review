@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Review Website</title>
+
+  </head>
+  <body>
+    <header>
+      <h1>My Book Reviews</h1>
+      <nav>
+        <a href="#featured-reviews">featured-reviews</a>   <a href="#browse">Browse Genres</a> 
+        <a href="#submit-review">Submit Review</a>
+        <a href="#login">Login/Register</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="browse">
+        <h2>Browse Books by Genre</h2>
+        
+          <li><a href="#genre-fiction">Fiction</a></li>
+          <li><a href="#genre-scifi">Science Fiction & Fantasy</a></li>
+          <li><a href="#genre-travel">Travel</a></li>
+          <li><a href="#genre-recipes">Recipes</a></li>
+        </ul>
+      </section>
+
+      <section id="featured-reviews">
+        <h2>Featured Book: The Martian</h2>
+        <article class="book-review">
+          <h3>The Martian by Andy Weir</h3>
+          <p><strong>Genre:</strong> Science Fiction</p>
+          <p><strong>Overall Rating:</strong> 4.8/5 Stars (aggregate)</p>
+
+          <h4>User Review: User123</h4>
+          <p>
+            <strong>Rating:</strong> &#9733;&#9733;&#9733;&#9733;&#9734; (4
+            Stars)
+          </p>
+          <p>
+            A fantastic read! Andy Weir really nails the technical details. The
+            pacing is quick, and the protagonist is highly engaging. Highly
+            recommended for any science buff.
+          </p>
+          <hr />
+          <h4>User Review: ReaderJane</h4>
+          <p>
+            <strong>Rating:</strong> &#9733;&#9733;&#9733;&#9733;&#9733; (5
+            Stars)
+          </p>
+          <p>
+            I couldn't put this book down. Tense, funny, and clever. A
+            masterpiece of modern sci-fi.
+          </p>
+        </article>
+      </section>
+
+      <section id="submit-review">
+        <h2>Submit Your Review</h2>
+     
+        <form action="#" method="POST">
+          <label for="book-title">Book Title:</label>
+          <input type="text" id="book-title" name="book-title" required /><br /><br />
+          <br />
+          <label for="reviewer-name">Your Name/Username:</label>
+          <input type="text" id="reviewer-name" name="reviewer-name" required /><br /><br />
+          <br />
+          <label for="genre-select">Genre:</label>
+          <select id="genre-select" name="genre"><br /><br />
+            <option value="fiction">Fiction</option>
+            <option value="scifi">Science Fiction & Fantasy</option>
+            <option value="travel">Travel</option>
+            <option value="recipes">Recipes</option>
+          </select>
+          <br /><br /><br />
+          <label for="rating">Rating (1-5 stars):</label>
+          
+          <input
+            type="number"
+            id="rating"
+            name="rating"
+            min="1"
+            max="5"
+            required
+          /><br /><br />
+          <br />
+          <label for="review-body">Your Review:</label>
+          <textarea
+            id="review-body"
+            name="review-body"
+            rows="4"
+            required
+          ></textarea>
+          <br /><br /><br />
+          <button type="submit">Post Review</button>
+        </form>
+      </section>
+    </main>
+
+    
+  </body>
+</html>
